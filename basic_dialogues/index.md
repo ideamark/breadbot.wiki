@@ -1,6 +1,4 @@
-# basic_dialogues
-
-## knowledge
+### knowledge
 * [biography.yml](knowledge/gbiography.yml)
 * [computers.yml](knowledge/gcomputers.yml)
 * [drugs.yml](knowledge/gdrugs.yml)
@@ -19,5 +17,3 @@
 * [sex.yml](knowledge/gsex.yml)
 * [sports.yml](knowledge/gsports.yml)
 * [stories.yml](knowledge/gstories.yml)
-
-## person

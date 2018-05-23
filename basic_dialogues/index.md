@@ -1,3 +1,5 @@
+# Basic Dialogues
+
 ### knowledge
 * [biography.yml](knowledge/gbiography.yml)
 * [computers.yml](knowledge/gcomputers.yml)

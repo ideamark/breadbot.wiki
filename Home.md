@@ -5,8 +5,9 @@
 * [Download](https://github.com/ideamark/breadbot)
 
 ### Corpus
+* [basic](basic)
 * [basic_dialogues](basic_dialogues)
-* [knowledge](knowledge/index)
+* [[knowledge](knowledge/index)
 * [mp](mp/index)
 * [open_subtitles](open_subtitles/index)
 * [twitter](twitter/index)

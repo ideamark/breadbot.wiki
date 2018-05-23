@@ -1,9 +1,0 @@
-## Breadbot
-* [About](https://github.com/ideamark/breadbot/blob/master/README.md)
-
-## Corpus
-* [basic_dialogues](basic_dialogues/index.md)
-* [knowledge](/knowledge/index.md)
-* [mp](/mp/index.md)
-* [open_subtitles](/open_subtitles/index.md)
-* [twitter](twitter/index)

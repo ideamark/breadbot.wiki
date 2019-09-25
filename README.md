@@ -1,3 +1,4 @@
-# ideamark.github.io
+The Homepage of Breadbot.
 
-* The website of Breadbot.
+Download by:
+* `git clone https://github.com/ideamark/ideamark.github.io`
